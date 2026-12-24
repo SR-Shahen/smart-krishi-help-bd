@@ -1,5 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import CropInformation from "./pages/CropInformation";
+import CropDisease from "./pages/CropDisease";
+
 import { useState } from "react";
 import "./App.css";
 
@@ -122,6 +124,7 @@ function HomePage() {
         <div className="nav-links">
           <a href="#home">{t.home}</a>
           <a href="/crops">Crop Information</a>
+          <a href="/diseases">Crop Diseases</a>
           <a href="#search">{t.search}</a>
           <a href="#about">{t.about}</a>
 
@@ -240,6 +243,7 @@ function App() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/crops" element={<CropInformation />} />
+      <Route path="/diseases" element={<CropDisease />} />
     </Routes>
   );
 }
