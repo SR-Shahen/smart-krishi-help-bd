@@ -355,3 +355,62 @@ footer {
     flex-direction: column;
   }
 }
+
+.location-page {
+  min-height: 80vh;
+  padding: 45px 6%;
+}
+
+.location-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.location-heading h1 {
+  color: #176b3a;
+  margin-bottom: 12px;
+}
+
+.location-heading p {
+  margin-bottom: 20px;
+}
+
+.location-form {
+  max-width: 550px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.location-form label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: bold;
+}
+
+.location-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #bbb;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.location-form select:disabled {
+  background: #eee;
+  cursor: not-allowed;
+}
+
+.selected-location {
+  margin-top: 25px;
+  padding: 18px;
+  background: #e5f4e9;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+.selected-location h3 {
+  color: #176b3a;
+}
