@@ -208,3 +208,68 @@ footer {
     justify-content: center;
   }
 }
+
+.crop-page {
+  min-height: 80vh;
+  padding: 45px 6%;
+}
+
+.crop-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.crop-heading h1 {
+  color: #176b3a;
+  margin-bottom: 12px;
+}
+
+.crop-heading p {
+  margin-bottom: 20px;
+}
+
+.crop-search {
+  max-width: 550px;
+  margin: 0 auto 35px;
+}
+
+.crop-search input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #bbb;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+.information-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.information-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.information-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.information-content {
+  padding: 20px;
+}
+
+.information-content h2 {
+  color: #176b3a;
+  margin-bottom: 12px;
+}
+
+.information-content p {
+  line-height: 1.7;
+  margin-bottom: 10px;
+}

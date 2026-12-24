@@ -1,4 +1,5 @@
-
+import { Routes, Route } from "react-router-dom";
+import CropInformation from "./pages/CropInformation";
 import { useState } from "react";
 import "./App.css";
 
@@ -95,7 +96,7 @@ const cropData = [
   },
 ];
 
-function App() {
+function HomePage() {
   const [language, setLanguage] = useState("bn");
   const [search, setSearch] = useState("");
   const [selectedCrop, setSelectedCrop] = useState(null);
@@ -120,6 +121,7 @@ function App() {
 
         <div className="nav-links">
           <a href="#home">{t.home}</a>
+          <a href="/crops">Crop Information</a>
           <a href="#search">{t.search}</a>
           <a href="#about">{t.about}</a>
 
@@ -230,6 +232,15 @@ function App() {
         <p>{t.footer}</p>
       </footer>
     </div>
+  );
+}
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/crops" element={<CropInformation />} />
+    </Routes>
   );
 }
 
