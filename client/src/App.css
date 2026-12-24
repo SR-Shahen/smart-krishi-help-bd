@@ -414,3 +414,79 @@ footer {
 .selected-location h3 {
   color: #176b3a;
 }
+
+.help-page {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.help-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.help-heading h1 {
+  color: #176b38;
+  margin-bottom: 10px;
+}
+
+.help-form {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.help-form label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.help-form input,
+.help-form select,
+.help-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 7px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.help-form select:disabled {
+  background: #eeeeee;
+  cursor: not-allowed;
+}
+
+.help-form h3 {
+  color: #176b38;
+  margin: 18px 0 4px;
+}
+
+.help-submit {
+  background: #16803c;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.help-submit:hover {
+  background: #105f2c;
+}
+
+.help-message {
+  padding: 12px;
+  background: #e8f5e9;
+  color: #176b38;
+  border-radius: 7px;
+  text-align: center;
+}
