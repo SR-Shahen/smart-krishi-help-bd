@@ -4,7 +4,8 @@ import CropDisease from "./pages/CropDisease";
 import Location from "./pages/Location";
 import AskForHelp from "./pages/AskForHelp";
 import About from "./pages/About";
-
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 import { useState } from "react";
 import "./App.css";
 
@@ -121,27 +122,6 @@ function HomePage() {
 
   return (
     <div className="app">
-      <nav className="navbar">
-        <h2>🌱 Smart Krishi Help BD</h2>
-
-        <div className="nav-links">
-          <a href="#home">{t.home}</a>
-          <a href="/crops">Crop Information</a>
-          <a href="/diseases">Crop Diseases</a>
-          <a href="/ask-for-help">কৃষি সহায়তা</a>
-          <a href="/location">Select Location</a>
-          <a href="about">About Us</a>
-          <a href="#search">{t.search}</a>
-          <a href="#about">{t.about}</a>
-
-          <button
-            className="language-button"
-            onClick={() => setLanguage(language === "bn" ? "en" : "bn")}
-          >
-            {language === "bn" ? "English" : "বাংলা"}
-          </button>
-        </div>
-      </nav>
 
       <section className="hero" id="home">
         <h1>{t.heading}</h1>
@@ -237,24 +217,30 @@ function HomePage() {
         <p>{t.aboutText}</p>
       </section>
 
-      <footer>
-        <p>{t.footer}</p>
-      </footer>
+      
     </div>
   );
 }
 
+
+
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/crops" element={<CropInformation />} />
-      <Route path="/diseases" element={<CropDisease />} />
-      <Route path="/location" element={<Location />} />
-      <Route path="/ask-for-help" element={<AskForHelp />} />
-      <Route path="/about" element={<About />} />
-    </Routes>
+    <>
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/crops" element={<CropInformation />} />
+        <Route path="/diseases" element={<CropDisease />} />
+        <Route path="/location" element={<Location />} />
+        <Route path="/ask-for-help" element={<AskForHelp />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+
+      <Footer />
+    </>
   );
 }
-
 export default App;
+
